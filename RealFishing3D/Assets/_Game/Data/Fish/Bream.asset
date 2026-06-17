@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 275b703ae3e1878488b838c6f8a7cdc4, type: 3}
+  m_Name: Bream
+  m_EditorClassIdentifier: Assembly-CSharp::FishData
+  fishName: "\u041B\u0435\u0449"
+  modelPrefab: {fileID: 3721779870088245588, guid: 273edbfcf2e034749a05691945852094, type: 3}
+  minWeightKg: 0.3
+  maxWeightKg: 3.5
+  minLengthCm: 25
+  maxLengthCm: 55
+  biteStyle: 4
+  spawnWeight: 2
+  minBiteDelay: 5
+  maxBiteDelay: 12
+  hookWindow: 1.1
+  nightBiteFactor: 5
+  baseValue: 14
+  fightStrength: 1.3
+  stamina: 6
+  escapeRisk: 0.12

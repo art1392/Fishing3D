@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05c7719a3f35aae4a8e05d2877192710, type: 3}
+  m_Name: Line5_Braid
+  m_EditorClassIdentifier: Assembly-CSharp::LineData
+  lineName: "\u041F\u043B\u0435\u0442\u0451\u043D\u043A\u0430 0.30"
+  diameterMm: 0.3
+  strengthKg: 20
+  price: 1400
+  tint: {r: 0.75, g: 0.75, b: 0.82, a: 0.85}

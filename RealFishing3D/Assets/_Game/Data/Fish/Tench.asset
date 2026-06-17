@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 275b703ae3e1878488b838c6f8a7cdc4, type: 3}
+  m_Name: Tench
+  m_EditorClassIdentifier: Assembly-CSharp::FishData
+  fishName: "\u041B\u0438\u043D\u044C"
+  modelPrefab: {fileID: 2607829039204580144, guid: 0cca5e7ac05b97541be15e6e1035f971, type: 3}
+  minWeightKg: 0.3
+  maxWeightKg: 2.5
+  minLengthCm: 25
+  maxLengthCm: 45
+  biteStyle: 3
+  spawnWeight: 1.2
+  minBiteDelay: 6
+  maxBiteDelay: 14
+  hookWindow: 1.1
+  nightBiteFactor: 3
+  baseValue: 20
+  fightStrength: 1.6
+  stamina: 6
+  escapeRisk: 0.2

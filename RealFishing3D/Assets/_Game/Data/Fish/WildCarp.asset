@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 275b703ae3e1878488b838c6f8a7cdc4, type: 3}
+  m_Name: WildCarp
+  m_EditorClassIdentifier: Assembly-CSharp::FishData
+  fishName: "\u0421\u0430\u0437\u0430\u043D"
+  modelPrefab: {fileID: 930919228230104291, guid: e4fa4356818e0b2498566486a3e808d3, type: 3}
+  minWeightKg: 3
+  maxWeightKg: 15
+  minLengthCm: 40
+  maxLengthCm: 90
+  biteStyle: 3
+  spawnWeight: 1
+  minBiteDelay: 8
+  maxBiteDelay: 20
+  hookWindow: 0.7
+  nightBiteFactor: 5
+  baseValue: 100
+  fightStrength: 1.8
+  stamina: 14
+  escapeRisk: 0.4
